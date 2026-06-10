@@ -1,0 +1,12 @@
+[project]
+name = "python-oop-template"
+version = "0.1.0"
+description = "Python object-oriented programming examples, data structures, algorithms, and design patterns."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
